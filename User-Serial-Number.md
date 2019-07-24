@@ -18,6 +18,7 @@ The final USN are represented as:
 
 Example: `9244-EDYM-535W`
 
+'E' is inserted to denote the id is derived from atecc chip.
 
 
 
