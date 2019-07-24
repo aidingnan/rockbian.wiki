@@ -21,5 +21,5 @@ Example: `9244-EDYM-535W`
 'E' is inserted to denote the id is derived from atecc chip.
 
 
-
+98-E8-FB
 
