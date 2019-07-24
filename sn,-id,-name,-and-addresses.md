@@ -124,3 +124,11 @@ dev_addr:  98:E8:FB:95:03:CE
 - product
 - host_addr
 - dev_addr
+
+## 其他
+
+Ubuntu的udev rules会根据如下规则命名网卡。
+
+```
+ATTR{address}=="?[014589cd]:*"
+```
