@@ -9,7 +9,7 @@
 第一个文件是`rkusb`预载入内存的loader；第二个文件是emmc头部32M的内容合并在一起，包括分区表，`idbloader`，`uboot`, `trust`等等；第三个文件是文件系统，以zstd格式压缩，需要安装`zstd`包，使用`unzstd`命令解压获得`vol.img`文件。
 
 ```
-unzstd vol.img.zst
+unzstd -k vol.img.zst
 sudo rkdeveloptool db rk3328_loader_v1.16.250.bin
 sudo rkdeveloptool wl 0x00 rk3328-backus-emmc-8g-8a10e84.img
 sudo rkdeveloptool wl 0x10000 vol.img
