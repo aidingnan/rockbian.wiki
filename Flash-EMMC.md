@@ -15,3 +15,9 @@ sudo rkdeveloptool wl 0x00 rk3328-backus-emmc-8g-8a10e84.img
 sudo rkdeveloptool wl 0x10000 vol.img
 sudo rkdeveloptool rd
 ``` 
+
+在本项目的release中前面两个文件基本上不会更新；大部分release只会更新第三个文件，所以每次只下载该文件即可。
+
+前面两个文件可以在`v1.0.10-alpha10` release下载：
+
+https://github.com/aidingnan/rockbian/releases/tag/v1.0.10-alpha10
